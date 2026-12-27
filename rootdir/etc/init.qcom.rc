@@ -451,6 +451,7 @@ on property:ro.vendor.ril.mbn_copy_completed=1
     write /data/vendor/radio/copy_complete 1
 
 on charger
+    setprop persist.sys.usb.config charging
     start qcom-post-boot
 
 on property:vendor.display.lcd_density=*
