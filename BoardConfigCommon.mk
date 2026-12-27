@@ -82,7 +82,7 @@ KERNEL_CROSS_COMPILE = \
     HOSTCC=$(KERNEL_LLVM_BIN)/clang HOSTCXX=$(KERNEL_LLVM_BIN)/clang++ \
     HOSTLD=$(KERNEL_LLVM_BIN)/ld.lld HOSTAR=$(KERNEL_LLVM_BIN)/llvm-ar
 
-TARGET_KERNEL_SOURCE := kernel/motorola/msm8953
+TARGET_KERNEL_SOURCE := kernel/motorola/msm89xx
 TARGET_KERNEL_VERSION := 4.19
 
 # Lights
