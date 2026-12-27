@@ -142,7 +142,6 @@ PRODUCT_PACKAGES += \
 
 # Init & Rootdir
 PRODUCT_PACKAGES += \
-    init.class_main.sh \
     init.hidl.sensor.rc \
     init.mmi.chipset.rc \
     init.mmi.rc \
@@ -313,9 +312,11 @@ PRODUCT_PACKAGES += \
     qti_telephony_hidl_wrapper.xml \
     qti-telephony-utils \
     qti_telephony_utils.xml \
+    sanders-telephony-stub \
     telephony-ext
 
 PRODUCT_BOOT_JARS += \
+    sanders-telephony-stub \
     telephony-ext
 
 # Sensors
