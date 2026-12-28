@@ -345,7 +345,7 @@ firmware_directories /vendor/firmware_mnt/image/
 /sys/class/kgsl/kgsl-3d0    bus_split                0664    root  system
 
 # DTV
-/dev/isdbt                 0660 vendor_mot_dtv vendor_mot_dtv
+/dev/isdbt                 0666 vendor_mot_dtv vendor_mot_dtv
 
 # Egistec fingerprint
 /dev/esfp0                0660   system     system
