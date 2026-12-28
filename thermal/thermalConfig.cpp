@@ -208,6 +208,14 @@ namespace thermal {
 			115000,
 			true,
 		},
+		{
+			TemperatureType::SKIN,
+			{ "case-therm-adc" },
+			"skin",
+			50000,
+			95000,
+			true,
+		},
 	};
 
 	std::vector<std::string> cpu_sensors_sdm710 =
