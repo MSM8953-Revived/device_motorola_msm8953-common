@@ -33,7 +33,6 @@ vendor.audio.use.sw.ape.decoder=false
 vendor.voice.path.for.pcm.voip=false
 
 # Bluetooth
-ro.qualcomm.bt.hci_transport=smd
 vendor.qcom.bluetooth.soc=pronto
 
 # FRP / Security
