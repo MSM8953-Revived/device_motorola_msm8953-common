@@ -3,3 +3,4 @@ r_dir_file(fsck_untrusted, sysfs_dm)
 # /data/media
 allow fsck_untrusted media_rw_data_file:dir getattr;
 dontaudit fsck_untrusted sysfs:file read;
+dontaudit fsck_untrusted sysfs:dir r_dir_perms;

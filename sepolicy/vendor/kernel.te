@@ -2,3 +2,10 @@ r_dir_file(kernel, debugfs_wlan)
 allow kernel kernel:capability { kill };
 allow kernel self:socket create;
 allow kernel sepolicy_file:file getattr;
+
+# diag QRTR channels are only used for modem debugging: open them on
+# debuggable builds, keep them closed quietly on user builds
+userdebug_or_eng(`
+  allow kernel self:qipcrtr_socket create_socket_perms_no_ioctl;
+')
+dontaudit kernel self:qipcrtr_socket create;

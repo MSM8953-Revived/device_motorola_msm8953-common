@@ -59,3 +59,5 @@ allow vendor_toolbox {
 }:file { r_file_perms setattr };
 
 allow vendor_toolbox persist_audio_file:file { getattr };
+
+dontaudit vendor_toolbox self:capability dac_read_search;
