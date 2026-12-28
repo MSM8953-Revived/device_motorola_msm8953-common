@@ -7,6 +7,9 @@
 # Add common definitions for Qualcomm
 $(call inherit-product, hardware/qcom-caf/common/common.mk)
 
+# MiThorium audio, display and media HALs
+$(call inherit-product-if-exists, hardware/mithorium/mithorium_qcom_hals.mk)
+
 # Dalvik
 $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 
@@ -65,20 +68,19 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json
 
 # Display / Graphics
-$(call soong_config_set_bool,libui,legacy_gralloc,true)
-
 PRODUCT_PACKAGES += \
-    android.hardware.graphics.allocator@2.0-impl:64 \
-    android.hardware.graphics.allocator@2.0-service \
+    android.hardware.graphics.mapper@3.0-impl-qti-display \
+    android.hardware.graphics.mapper@4.0-impl-qti-display \
     android.hardware.graphics.composer@2.1-service \
-    android.hardware.graphics.mapper@2.0-impl-2.1 \
     gralloc.msm8953 \
-    hwcomposer.qcom \
+    hwcomposer.msm8953 \
+    libgralloc1shim \
     libdisplayconfig \
     libqdMetaData \
     libtinyxml \
     libvulkan \
     vendor.display.config@1.0.vendor \
+    vendor.qti.hardware.display.allocator-service \
     vendor.qti.hardware.memtrack-service
 
 # Disable Vulkan feature level 1

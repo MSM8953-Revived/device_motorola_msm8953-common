@@ -91,6 +91,7 @@ TARGET_PROVIDES_LIBLIGHT := true
 # Media & OMX
 TARGET_SUPPORTS_OMX_SERVICE := true
 TARGET_USES_ION := true
+TARGET_USES_HWC2 := true
 
 # Partitions - Copy out & Filesystem Types
 TARGET_COPY_OUT_SYSTEM := system
