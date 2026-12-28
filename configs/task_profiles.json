@@ -53,11 +53,6 @@
       "FileV2": "memory.low"
     },
     {
-      "Name": "MemSwappiness",
-      "Controller": "memory",
-      "File": "memory.swappiness"
-    },
-    {
       "Name": "MemUsage",
       "Controller": "memory",
       "File": "memory.usage_in_bytes"
@@ -86,6 +81,36 @@
       "Name": "CgroupProcs",
       "Controller": "cgroup2",
       "File": "cgroup.procs"
+    },
+    {
+      "Name": "MemEvents",
+      "Controller": "memory",
+      "File": "memory.events"
+    },
+    {
+      "Name": "MemEventsLocal",
+      "Controller": "memory",
+      "File": "memory.events.local"
+    },
+    {
+      "Name": "MemCurrent",
+      "Controller": "memory",
+      "File": "memory.current"
+    },
+    {
+      "Name": "MemHigh",
+      "Controller": "memory",
+      "File": "memory.high"
+    },
+    {
+      "Name": "SwapMax",
+      "Controller": "memory",
+      "File": "memory.swap.max"
+    },
+    {
+      "Name": "CgroupKill",
+      "Controller": "cgroup2",
+      "File": "cgroup.kill"
     }
   ],
 
@@ -599,15 +624,6 @@
             "Name": "MemSoftLimit",
             "Value": "16M"
           }
-        },
-        {
-          "Name": "SetAttribute",
-          "Params":
-          {
-            "Name": "MemSwappiness",
-            "Value": "150"
-
-          }
         }
       ]
     },
@@ -620,14 +636,6 @@
           {
             "Name": "MemSoftLimit",
             "Value": "512M"
-          }
-        },
-        {
-          "Name": "SetAttribute",
-          "Params":
-          {
-            "Name": "MemSwappiness",
-            "Value": "100"
           }
         }
       ]
@@ -660,6 +668,39 @@
     {
       "Name": "SCHED_QOS_SENSITIVE_EXTREME",
       "Actions": []
+    },
+    {
+      "Name": "CompactFull",
+      "Actions": [
+        {
+          "Name": "Compact",
+          "Params": {
+            "Type": "full"
+          }
+        }
+      ]
+    },
+    {
+      "Name": "CompactAnon",
+      "Actions": [
+        {
+          "Name": "Compact",
+          "Params": {
+            "Type": "anon"
+          }
+        }
+      ]
+    },
+    {
+      "Name": "CompactFile",
+      "Actions": [
+        {
+          "Name": "Compact",
+          "Params": {
+            "Type": "file"
+          }
+        }
+      ]
     }
   ],
 

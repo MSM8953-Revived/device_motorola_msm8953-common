@@ -32,3 +32,5 @@ genfscon sysfs /class/capsense                                                  
 
 # Wi-Fi (WCNSS / Prima)
 genfscon sysfs /devices/platform/soc/a000000.qcom,wcnss-wlan/net                                                                      u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/soc/soc:qcom,cpu0-cpu-ddr-latfloor/devfreq    u:object_r:sysfs_devfreq:s0
+genfscon sysfs /devices/platform/soc/soc:qcom,cpu4-cpu-ddr-latfloor/devfreq    u:object_r:sysfs_devfreq:s0

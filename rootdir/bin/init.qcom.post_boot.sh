@@ -80,55 +80,55 @@ case "$target" in
                 # init task load, restrict wakeups to preferred cluster
                 echo 15 > /proc/sys/kernel/sched_init_task_load
 
-                for devfreq_gov in /sys/class/devfreq/*qcom,mincpubw*/governor
+                for devfreq_gov in /sys/class/devfreq/*cpu-ddr-latfloor*/governor
                 do
-                    echo "cpufreq" > $devfreq_gov
+                    echo "compute" > $devfreq_gov
                 done
 
-                for devfreq_gov in /sys/class/devfreq/soc:qcom,cpubw/governor
+                for devfreq_gov in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/governor
                 do
                     echo "bw_hwmon" > $devfreq_gov
-                    for cpu_io_percent in /sys/class/devfreq/soc:qcom,cpubw/bw_hwmon/io_percent
+                    for cpu_io_percent in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/bw_hwmon/io_percent
                     do
                         echo 34 > $cpu_io_percent
                     done
-                    for cpu_guard_band in /sys/class/devfreq/soc:qcom,cpubw/bw_hwmon/guard_band_mbps
+                    for cpu_guard_band in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/bw_hwmon/guard_band_mbps
                     do
                         echo 0 > $cpu_guard_band
                     done
-                    for cpu_hist_memory in /sys/class/devfreq/soc:qcom,cpubw/bw_hwmon/hist_memory
+                    for cpu_hist_memory in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/bw_hwmon/hist_memory
                     do
                         echo 20 > $cpu_hist_memory
                     done
-                    for cpu_hyst_length in /sys/class/devfreq/soc:qcom,cpubw/bw_hwmon/hyst_length
+                    for cpu_hyst_length in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/bw_hwmon/hyst_length
                     do
                         echo 10 > $cpu_hyst_length
                     done
-                    for cpu_idle_mbps in /sys/class/devfreq/soc:qcom,cpubw/bw_hwmon/idle_mbps
+                    for cpu_idle_mbps in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/bw_hwmon/idle_mbps
                     do
                         echo 1600 > $cpu_idle_mbps
                     done
-                    for cpu_low_power_delay in /sys/class/devfreq/soc:qcom,cpubw/bw_hwmon/low_power_delay
+                    for cpu_low_power_delay in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/bw_hwmon/low_power_delay
                     do
                         echo 20 > $cpu_low_power_delay
                     done
-                    for cpu_low_power_io_percent in /sys/class/devfreq/soc:qcom,cpubw/bw_hwmon/low_power_io_percent
+                    for cpu_low_power_io_percent in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/bw_hwmon/low_power_io_percent
                     do
                         echo 34 > $cpu_low_power_io_percent
                     done
-                    for cpu_mbps_zones in /sys/class/devfreq/soc:qcom,cpubw/bw_hwmon/mbps_zones
+                    for cpu_mbps_zones in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/bw_hwmon/mbps_zones
                     do
                         echo "1611 3221 5859 6445 7104" > $cpu_mbps_zones
                     done
-                    for cpu_sample_ms in /sys/class/devfreq/soc:qcom,cpubw/bw_hwmon/sample_ms
+                    for cpu_sample_ms in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/bw_hwmon/sample_ms
                     do
                         echo 4 > $cpu_sample_ms
                     done
-                    for cpu_up_scale in /sys/class/devfreq/soc:qcom,cpubw/bw_hwmon/up_scale
+                    for cpu_up_scale in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/bw_hwmon/up_scale
                     do
                         echo 250 > $cpu_up_scale
                     done
-                    for cpu_min_freq in /sys/class/devfreq/soc:qcom,cpubw/min_freq
+                    for cpu_min_freq in /sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/min_freq
                     do
                         echo 1611 > $cpu_min_freq
                     done

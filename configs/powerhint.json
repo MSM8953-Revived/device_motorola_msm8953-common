@@ -55,19 +55,6 @@
       "ResetOnInit": true
     },
     {
-      "Name": "GPUIdleTimer",
-      "Path": "/sys/class/kgsl/kgsl-3d0/idle_timer",
-      "Values": [
-        "5000",
-        "80"
-      ],
-      "Comments": [
-        "Idle timeout in ms; 80 is the msm8953 default"
-      ],
-      "DefaultIndex": 1,
-      "ResetOnInit": true
-    },
-    {
       "Name": "GPUForceRailOn",
       "Path": "/sys/class/kgsl/kgsl-3d0/force_rail_on",
       "Values": [
@@ -125,6 +112,19 @@
         "1"
       ],
       "DefaultIndex": 0,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUDDRMinFreq",
+      "Path": "/sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/min_freq",
+      "Values": [
+        "5712",
+        "1611"
+      ],
+      "Comments": [
+        "CPU to DDR bandwidth floor in MB/s; 1611 is what post_boot sets"
+      ],
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
@@ -215,6 +215,12 @@
       "Node": "UclampTALatency",
       "Duration": 3000,
       "Value": "1"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "CPUDDRMinFreq",
+      "Duration": 3000,
+      "Value": "5712"
     },
     {
       "PowerHint": "AUDIO_LAUNCH",
