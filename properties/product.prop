@@ -105,3 +105,4 @@ persist.timed.enable=true
 
 # Wifi
 wifi.interface=wlan0
+ro.bpf.kver_override=5.15.211
