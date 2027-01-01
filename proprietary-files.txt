@@ -241,6 +241,9 @@ system_ext/lib64/libdiag_system.so|dc2de2086df46099fe97391d1d8162485bacba3c
 system_ext/lib64/vendor.qti.diaghal@1.0.so|92555fd8ae83569d61a26ea3ab33e3f2d89a5729
 vendor/bin/irsc_util|121deb2d6fd21b122c6a8ca8b30ef167f6b90f61
 vendor/lib/libdiag.so|880a60ae1c104bff1dbe0abe55e515547625a2dc
+vendor/lib/libqmi_cci.so|9b58cbf1061250e917534ff94105c8d8c8d467df
+vendor/lib/libqmi_common_so.so|ff25aa6185ebf0700fd5c7d913f383bcd09ea866
+vendor/lib/libqmi_encdec.so|d8642bf7e8193db310dafad8116222f3b3d9013a
 vendor/lib64/libdiag.so|dc158f53de3fadeb8760eea0f4eaac45ff11c121
 vendor/lib64/libdsi_netctrl.so|2040fbd661a67caa1160ae643ba3c60ce4324416
 vendor/lib64/libdsutils.so|168d827a6e5eea94587aa251e631848aa04f5304
@@ -373,6 +376,7 @@ vendor/lib64/vendor.qti.ims.rcsconfig@2.1.so|f52f0cd5e19455eba97dea61542217d4aa5
 # Sensors  - from deen_sprout
 vendor/bin/capsense_reset
 vendor/bin/sensors.qti
+vendor/lib/libsensor1.so|637aa4ec588533a3dcddb6ed95a7434f1f6b7d59
 vendor/lib64/libsensor1.so
 vendor/lib64/libsensor_reg.so
 vendor/lib64/libsensorcal.so
