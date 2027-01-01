@@ -376,7 +376,6 @@ vendor/lib64/vendor.qti.ims.rcsconfig@2.1.so|f52f0cd5e19455eba97dea61542217d4aa5
 
 # Sensors  - from deen_sprout
 vendor/bin/capsense_reset
-vendor/bin/sensors.qti
 vendor/lib/libsensor1.so|637aa4ec588533a3dcddb6ed95a7434f1f6b7d59
 vendor/lib64/libsensor1.so
 vendor/lib64/libsensor_reg.so
