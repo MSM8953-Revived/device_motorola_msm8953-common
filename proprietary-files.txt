@@ -243,6 +243,7 @@ vendor/bin/irsc_util|121deb2d6fd21b122c6a8ca8b30ef167f6b90f61
 vendor/lib/libdiag.so|880a60ae1c104bff1dbe0abe55e515547625a2dc
 vendor/lib/libqmi_cci.so|9b58cbf1061250e917534ff94105c8d8c8d467df
 vendor/lib/libqmi_common_so.so|ff25aa6185ebf0700fd5c7d913f383bcd09ea866
+vendor/lib/libqmi_csi.so|73749863f412035d1822f58f177ea27b0810387d
 vendor/lib/libqmi_encdec.so|d8642bf7e8193db310dafad8116222f3b3d9013a
 vendor/lib64/libdiag.so|dc158f53de3fadeb8760eea0f4eaac45ff11c121
 vendor/lib64/libdsi_netctrl.so|2040fbd661a67caa1160ae643ba3c60ce4324416
