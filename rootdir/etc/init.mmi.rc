@@ -94,9 +94,6 @@ on post-fs-data
     # Setup folder for native to transfer data to NativeDropBoxAgent
     mkdir /data/vendor/dropbox-add 0730 log diag
 
-    # Create panic dump dir.
-    mkdir /data/vendor/dontpanic 0750 root log
-
     # Create directory for cutback
     mkdir /data/vendor/misc/cutback 0770 radio wifi
 
