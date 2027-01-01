@@ -33,6 +33,7 @@ bool IsUBwcEnabled(int format, uint64_t usage);
 int GetYUVPlaneInfo(const private_handle_t *hnd, struct android_ycbcr *ycbcr);
 int GetRgbDataAddress(private_handle_t *hnd, void **rgb_data);
 bool IsUncompressedRGBFormat(int format);
+bool IsGPUSupportedHwBuffer(uint64_t usage);
 
 }  // namespace gralloc
 
@@ -88,6 +89,10 @@ int GetYUVPlaneInfo(const private_handle_t *hnd, struct android_ycbcr *ycbcr) {
 
 int GetRgbDataAddress(private_handle_t *hnd, void **rgb_data) {
     return gralloc::GetRgbDataAddress(hnd, rgb_data);
+}
+
+bool IsGPUSupportedHwBuffer(gralloc1_producer_usage_t usage) {
+    return gralloc::IsGPUSupportedHwBuffer(static_cast<uint64_t>(usage));
 }
 
 bool IsUncompressedRGBFormat(int format) {
