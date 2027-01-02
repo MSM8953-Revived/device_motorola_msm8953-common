@@ -1,8 +1,8 @@
 # Audio
-af.fast_track_multiplier=2
+af.fast_track_multiplier?=2
 audio.deep_buffer.media=true
-audio.offload.min.duration.secs=30
-audio.offload.video=true
+audio.offload.min.duration.secs?=30
+audio.offload.video?=true
 
 # Bluetooth
 bluetooth.device.class_of_device=90,2,12
