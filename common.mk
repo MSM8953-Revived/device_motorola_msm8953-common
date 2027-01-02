@@ -283,8 +283,15 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.power-service.lineage-libperfmgr
 
+# msm8937 devices set MOTOROLA_SOC := msm8937, the others are msm8953
+ifeq ($(MOTOROLA_SOC),msm8937)
+    MOTOROLA_POWERHINT := powerhint-msm8937.json
+else
+    MOTOROLA_POWERHINT := powerhint.json
+endif
+
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
+    $(LOCAL_PATH)/configs/$(MOTOROLA_POWERHINT):$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
 
 # Protobuf
 PRODUCT_PACKAGES += \
